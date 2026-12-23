@@ -17,14 +17,10 @@ jobs:
     timeout-minutes: 350
     env:
       GH_TOKEN: ${{ github.token }}
-      MINUTES: ${{ github.event_name == 'schedule' && '120' || '320' }}
-      MODEL: gemma-4-E4B-it-Q4_K_M.gguf
+      MINUTES: '300'
+      MODEL: gemma-4-26B-A4B-it-UD-Q3_K_M.gguf
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/cache@v4
-        with:
-          path: ~/llm
-          key: llm-b13649-gemma-4-E4B-Q4_K_M
       - run: |
           pip install -q yt-dlp wordfreq
           python3 pipe/words.py
@@ -33,9 +29,9 @@ jobs:
       - run: |
           mkdir -p ~/llm; cd ~/llm
           [ -d bin ] || { gh release download b13649 -R ggml-org/llama.cpp -p '*bin-ubuntu-x64.tar.gz' -O b.tgz; mkdir bin; tar xf b.tgz -C bin; rm b.tgz; }
-          [ -f $MODEL ] || curl -sfL -o $MODEL "https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF/resolve/main/$MODEL"
+          [ -f $MODEL ] || curl -sfL -o $MODEL "https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF/resolve/main/$MODEL"
       - run: |
           S=$(find ~/llm/bin -name llama-server -type f | head -1); export LD_LIBRARY_PATH=$(dirname $S)
-          $S -m ~/llm/$MODEL -c 6144 -np 2 -t 4 --port 8080 --jinja --reasoning-budget 0 > /tmp/log 2>&1 &
+          $S -m ~/llm/$MODEL -c 4096 -np 1 -t 4 --port 8080 --jinja --reasoning-budget 0 > /tmp/log 2>&1 &
           for i in $(seq 120); do curl -sf localhost:8080/health > /dev/null && break; sleep 2; done
           python3 -u pipe/lessons.py || { tail -30 /tmp/log; exit 1; }
