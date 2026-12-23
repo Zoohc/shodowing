@@ -1,0 +1,109 @@
+{
+ "sec": 207,
+ "out": [
+  {
+   "t": "Do so much volume it would be unreasonable for you to fail.",
+   "ko": "실패할 수 없을 만큼 많이 연습하세요",
+   "blank": "volume",
+   "wrong": [
+    "volcano",
+    "voltage"
+   ],
+   "expr": "do so much ~ that ~",
+   "mean": "~를 그렇게 많이 하다以至于 ~",
+   "ex": "Do so much homework that you won't fail.",
+   "exko": "그렇게 많은 숙제를 해서 실패하지 않을 거예요."
+  },
+  {
+   "t": "You Don't Always Have To Put On a Brave Face",
+   "ko": "항상 강인한 얼굴을 내세울 필요는 없어요",
+   "blank": "brave",
+   "wrong": [
+    "brake",
+    "grave"
+   ],
+   "expr": "put on a brave face",
+   "mean": "강한 척 하다, 위장하다",
+   "ex": "I didn't put on a brave face; I just cried.",
+   "exko": "나는 강인한 척하지 않고 그냥 울었어요."
+  },
+  {
+   "t": "Keep getting passed over at work?",
+   "ko": "직장에서 계속 밀려나요?",
+   "blank": "passed",
+   "wrong": [
+    "pasted",
+    "passed"
+   ],
+   "expr": "get passed over",
+   "mean": "승진이나 기회를 놓치다",
+   "ex": "He kept getting passed over for promotion.",
+   "exko": "그는 계속 승진 기회를 놓쳤어요."
+  },
+  {
+   "t": "No one wants to buy software, but everyone wants their problems to go away.",
+   "ko": "소프트웨어를 사는 사람은 없지만, 문제를 해결하고 싶은 사람은 모두 있어요",
+   "blank": "problems",
+   "wrong": [
+    "promises",
+    "programs"
+   ],
+   "expr": "want something to go away",
+   "mean": "무언가가 사라지기를 바라고 싶다",
+   "ex": "I want this headache to go away.",
+   "exko": "이 두통이 사라지기를 원해요."
+  },
+  {
+   "t": "You can always build another business. But not another reputation.",
+   "ko": "다른 사업은 언제든 만들 수 있지만, 평판은 다시 못 만듭니다",
+   "blank": "reputation",
+   "wrong": [
+    "reputation",
+    "repentance"
+   ],
+   "expr": "build a reputation",
+   "mean": "평판을 쌓다",
+   "ex": "He worked hard to build a reputation for honesty.",
+   "exko": "그는 정직함으로 평판을 쌓기 위해 열심히 일했어요."
+  },
+  {
+   "t": "Why Hiring for Cultural Fit Can Backfire",
+   "ko": "문화 적합성 채용이 역효과 날 수 있어요",
+   "blank": "hiring",
+   "wrong": [
+    "hiding",
+    "hearing"
+   ],
+   "expr": "backfire",
+   "mean": "역효과를 내다, 실패하다",
+   "ex": "The new rule backfired and caused chaos.",
+   "exko": "새 규칙이 역효과를 내서 혼란만 가중시켰어요."
+  },
+  {
+   "t": "Your self doubt is lying to you",
+   "ko": "자신에 대한 의심이 당신을 속이고 있어요",
+   "blank": "doubt",
+   "wrong": [
+    "doubled",
+    "drought"
+   ],
+   "expr": "lie to someone",
+   "mean": "누군가를 속이다",
+   "ex": "The news lied to us about the weather.",
+   "exko": "뉴스는 날씨가 좋다고 우리를 속였어요."
+  },
+  {
+   "t": "Being a person is better than being perfect all the time",
+   "ko": "완벽함보다 사람이 되는 게 더 좋아요",
+   "blank": "perfect",
+   "wrong": [
+    "part",
+    "percent"
+   ],
+   "expr": "be better than ~",
+   "mean": "~보다 더 낫다",
+   "ex": "Mistakes are better than nothing.",
+   "exko": "실수도 무언가 하는 것보다 낫죠."
+  }
+ ]
+}

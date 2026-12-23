@@ -1,0 +1,109 @@
+{
+ "sec": 310,
+ "out": [
+  {
+   "t": "Do so much volume it would be unreasonable for you to fail.",
+   "ko": "엄청난 양으로 해내면 실패할 일 없을 거예요",
+   "blank": "volume",
+   "wrong": [
+    "valid",
+    "violent"
+   ],
+   "expr": "do so much ~ that …",
+   "mean": "~이 너무 많아서 …하다",
+   "ex": "I ate so much pizza that I felt sick.",
+   "exko": "피자를 너무 많이 먹어서 배가 아팠어."
+  },
+  {
+   "t": "You Don't Always Have To Put On a Brave Face",
+   "ko": "힘내라는 얼굴, 항상 짓지 않아도 돼요",
+   "blank": "brave",
+   "wrong": [
+    "grave",
+    "wave"
+   ],
+   "expr": "put on a brave face",
+   "mean": "힘든 상황에 겉으로는 괜찮은 척하다",
+   "ex": "He put on a brave face despite his sadness.",
+   "exko": "그는 슬픔에도 불구하고 겉으로는 괜찮은 척했어."
+  },
+  {
+   "t": "Keep getting passed over at work?",
+   "ko": "계속 회사에서 밀려나나요?",
+   "blank": "passed",
+   "wrong": [
+    "paste",
+    "pased"
+   ],
+   "expr": "get passed over",
+   "mean": "조직에서 누락되다, 간과되다",
+   "ex": "I got passed over for the promotion.",
+   "exko": "나는 승진에서 누락되었어."
+  },
+  {
+   "t": "No one wants to buy software, but everyone wants their problems to go away.",
+   "ko": "사람들은 소프트웨어를 사는 게 아니라 문제 해결을 원해",
+   "blank": "away",
+   "wrong": [
+    "play",
+    "stay"
+   ],
+   "expr": "go away",
+   "mean": "없어지다, 사라지다",
+   "ex": "The pain went away quickly.",
+   "exko": "통증이 금방 사라졌어."
+  },
+  {
+   "t": "You can always build another business. But not another reputation.",
+   "ko": "사업은 다시 시작할 수 있지만, 평판은 안 돼요",
+   "blank": "build",
+   "wrong": [
+    "billed",
+    "belt"
+   ],
+   "expr": "build ~",
+   "mean": "~을 쌓다, 구축하다",
+   "ex": "Let's build a strong team.",
+   "exko": "우리 강력한 팀을 만들어 봅시다."
+  },
+  {
+   "t": "Why Hiring for Cultural Fit Can Backfire",
+   "ko": "문화적 적합성 채용, 왜 위험할까요?",
+   "blank": "fit",
+   "wrong": [
+    "fate",
+    "bit"
+   ],
+   "expr": "backfire",
+   "mean": "실패하다, 역효과를 내다",
+   "ex": "His plan backfired.",
+   "exko": "그의 계획은 실패로 돌아갔어."
+  },
+  {
+   "t": "Your self doubt is lying to you",
+   "ko": "자기 의심은 당신을 속이고 있어요",
+   "blank": "doubt",
+   "wrong": [
+    "out",
+    "date"
+   ],
+   "expr": "lie to ~",
+   "mean": "~에게 거짓말하다",
+   "ex": "He lied to her about his age.",
+   "exko": "그는 그녀에게 자신의 나이에 대해 거짓말을 했어요."
+  },
+  {
+   "t": "Being a person is better than being perfect all the time",
+   "ko": "가끔은 완벽하지 않아도 괜찮아요",
+   "blank": "being",
+   "wrong": [
+    "bean",
+    "seen"
+   ],
+   "expr": "be about to ~",
+   "mean": "~하려 하다, 거의 ~할 지경이다",
+   "ex": "I'm being about to leave.",
+   "exko": "이제 곧 나가려고 해."
+  }
+ ]
+}
