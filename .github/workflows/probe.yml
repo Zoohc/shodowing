@@ -14,7 +14,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: models
         run: |
-          gh release download -R ggml-org/llama.cpp -p '*bin-ubuntu-x64*' -D /tmp/l || true
+          gh release download b13649 -R ggml-org/llama.cpp -p '*bin-ubuntu-x64*' -D /tmp/l || true
           ls /tmp/l; cd /tmp/l; for f in *; do case $f in *.zip) unzip -qo $f;; *) tar xf $f;; esac; done; cd -
           S=$(find /tmp/l -name llama-server -type f | head -1); export LD_LIBRARY_PATH=$(dirname $S)
           for m in "unsloth/gemma-4-E4B-it-GGUF gemma-4-E4B-it-Q4_K_M.gguf" "unsloth/gemma-3-12b-it-GGUF gemma-3-12b-it-Q4_K_M.gguf" "unsloth/Qwen3.5-9B-GGUF Qwen3.5-9B-Q4_K_M.gguf"; do
