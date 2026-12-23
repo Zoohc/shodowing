@@ -1,0 +1,50 @@
+말하기:askvinh:Vinh Giang
+말하기:JeffersonFisher:Jefferson Fisher
+말하기:chrisvoss:Chris Voss
+비즈니스:AlexHormozi:Alex Hormozi
+비즈니스:LeilaHormozi:Leila Hormozi
+비즈니스:CodieSanchezCT:Codie Sanchez
+비즈니스:ycombinator:Y Combinator
+비즈니스:StanfordGSB:Stanford GSB
+비즈니스:HarvardBusinessReview:Harvard Business Review
+비즈니스:CNBCMakeIt:CNBC Make It
+비즈니스:garyvee:GaryVee
+비즈니스:SharkTankGlobal:Shark Tank Global
+비즈니스:PatFlynn:Pat Flynn
+비즈니스:danielpriestley:Daniel Priestley
+비즈니스:noahkagan:Noah Kagan
+비즈니스:MyFirstMillionPod:My First Million
+비즈니스:TheRamseyShow:The Ramsey Show
+비즈니스:lennyspodcast:Lenny's Podcast
+비즈니스:a16z:a16z
+비즈니스:TechCrunch:TechCrunch
+비즈니스:BusinessInsider:Business Insider
+비즈니스:Entrepreneur:Entrepreneur
+비즈니스:fastcompany:Fast Company
+비즈니스:YourRichBFF:Your Rich BFF
+비즈니스:colinandsamir:Colin and Samir
+자기계발:melrobbins:Mel Robbins
+자기계발:SimonSinek:Simon Sinek
+자기계발:aliabdaal:Ali Abdaal
+자기계발:ChrisWillx:Chris Williamson
+자기계발:TheDiaryOfACEO:The Diary Of A CEO
+자기계발:RichRoll:Rich Roll
+자기계발:Goalcast:Goalcast
+자기계발:TomBilyeu:Tom Bilyeu
+자기계발:lewishowes:Lewis Howes
+자기계발:hubermanlab:Andrew Huberman
+자기계발:TheSchoolofLifeTV:The School of Life
+자기계발:mattdavella:Matt D'Avella
+자기계발:IAmMarkManson:Mark Manson
+자기계발:TED:TED
+자기계발:TEDx:TEDx Talks
+자기계발:TEDEd:TED-Ed
+자기계발:bigthink:Big Think
+자기계발:bbcideas:BBC Ideas
+자기계발:masterclass:MasterClass
+자기계발:JayShetty:Jay Shetty
+자기계발:nasdaily:Nas Daily
+말하기:BBCLearningEnglish:BBC Learning English
+말하기:RachelsEnglish:Rachel's English
+말하기:mmmEnglish_Emma:mmmEnglish
+커리어:AdviceWithErin:Advice With Erin
