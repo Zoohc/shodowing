@@ -1,0 +1,26 @@
+name: probe
+on:
+  push:
+    paths: ['.github/workflows/probe.yml']
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q -U yt-dlp
+      - run: |
+          {
+          nproc; free -g | head -2
+          for v in X7QmaNpl4P4 6CmzKYS-0-8 KJeRERTUhhg; do
+            yt-dlp --skip-download --write-auto-subs --sub-langs "en-orig,en" --sub-format json3 -o "s_%(id)s" "https://www.youtube.com/watch?v=$v" 2>&1 | tail -3 | cut -c1-300
+          done
+          for f in s_*.json3; do [ -f "$f" ] && echo "$f words $(grep -o tOffsetMs "$f" | wc -l)"; done
+          } > probe.txt 2>&1 || true
+          rm -f s_*
+      - run: |
+          git config user.name github-actions
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add probe.txt && git commit -m "probe" && git push
