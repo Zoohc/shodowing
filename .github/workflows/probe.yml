@@ -7,20 +7,25 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q -U yt-dlp
-      - run: |
-          {
-          nproc; free -g | head -2
-          for v in X7QmaNpl4P4 6CmzKYS-0-8 KJeRERTUhhg; do
-            yt-dlp --skip-download --write-auto-subs --sub-langs "en-orig,en" --sub-format json3 -o "s_%(id)s" "https://www.youtube.com/watch?v=$v" 2>&1 | tail -3 | cut -c1-300
+      - name: models
+        run: |
+          gh release download -R ggml-org/llama.cpp -p '*bin-ubuntu-x64*' -D /tmp/l || true
+          ls /tmp/l; cd /tmp/l; for f in *; do case $f in *.zip) unzip -qo $f;; *) tar xf $f;; esac; done; cd -
+          S=$(find /tmp/l -name llama-server -type f | head -1); export LD_LIBRARY_PATH=$(dirname $S)
+          for m in "unsloth/gemma-4-E4B-it-GGUF gemma-4-E4B-it-Q4_K_M.gguf" "unsloth/gemma-3-12b-it-GGUF gemma-3-12b-it-Q4_K_M.gguf" "unsloth/Qwen3.5-9B-GGUF Qwen3.5-9B-Q4_K_M.gguf"; do
+            set -- $m; curl -sL -o /tmp/m.gguf "https://huggingface.co/$1/resolve/main/$2"
+            $S -m /tmp/m.gguf -c 6144 -np 2 -t 4 --port 8080 --jinja --reasoning-budget 0 > /tmp/log 2>&1 & P=$!
+            for i in $(seq 90); do curl -sf localhost:8080/health >/dev/null && break; sleep 2; done
+            python3 gen.py test "test_$2.json" || tail -20 /tmp/log > "test_$2.json"
+            kill $P; sleep 3; rm /tmp/m.gguf
           done
-          for f in s_*.json3; do [ -f "$f" ] && echo "$f words $(grep -o tOffsetMs "$f" | wc -l)"; done
-          } > probe.txt 2>&1 || true
-          rm -f s_*
       - run: |
           git config user.name github-actions
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add probe.txt && git commit -m "probe" && git push
+          git rm -q --ignore-unmatch probe.txt
+          git add test_* && git commit -m "probe" && git pull --rebase && git push
